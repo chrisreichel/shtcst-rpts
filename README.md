@@ -11,7 +11,6 @@ Gerados diariamente às 01:00 BRT.
 
 ## Diários (últimos 30)
 
-- [11-2026-11-24](2026/11/2026-11-24/summary.md)
 - [11-2026-11-25](2026/11/2026-11-25/summary.md)
 - [11-2026-11-26](2026/11/2026-11-26/summary.md)
 - [11-2026-11-27](2026/11/2026-11-27/summary.md)
@@ -41,6 +40,7 @@ Gerados diariamente às 01:00 BRT.
 - [12-2026-12-21](2026/12/2026-12-21/summary.md)
 - [12-2026-12-22](2026/12/2026-12-22/summary.md)
 - [12-2026-12-23](2026/12/2026-12-23/summary.md)
+- [12-2026-12-24](2026/12/2026-12-24/summary.md)
 
 ## Mensais
 
@@ -58,4 +58,4 @@ Gerados diariamente às 01:00 BRT.
 
 ---
 
-Última atualização: 2026-12-24 07:15:01 BRT
+Última atualização: 2026-12-25 07:00:02 BRT
