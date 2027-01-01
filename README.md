@@ -51,6 +51,7 @@ Gerados diariamente às 01:00 BRT.
 - [2026-09](2026/2026-09/summary.md)
 - [2026-10](2026/2026-10/summary.md)
 - [2026-11](2026/2026-11/summary.md)
+- [2026-12](2026/2026-12/summary.md)
 
 ## All-Time
 
@@ -58,4 +59,4 @@ Gerados diariamente às 01:00 BRT.
 
 ---
 
-Última atualização: 2027-01-01 07:00:01 BRT
+Última atualização: 2027-01-01 07:10:02 BRT
