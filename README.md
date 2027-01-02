@@ -59,4 +59,4 @@ Gerados diariamente às 01:00 BRT.
 
 ---
 
-Última atualização: 2027-01-02 07:00:02 BRT
+Última atualização: 2027-01-02 07:15:02 BRT
